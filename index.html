@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>REDLINE OS</title>
+  <link rel="stylesheet" href="style.css?v=2026-12-03.1">
+</head>
+<body>
+  <div id="boot-screen">
+    <div class="boot-logo">REDLINE<span> OS</span></div>
+    <p>INITIALIZING SYSTEM...</p>
+    <div class="boot-progress"><div id="boot-progress-fill"></div></div>
+  </div>
+
+  <main id="desktop" class="hidden">
+    <header class="desktop-top">
+      <div class="system-name">REDLINE OS</div>
+      <div id="desktop-date"></div>
+    </header>
+
+    <section id="desktop-icons" class="desktop-icons"></section>
+
+    <aside class="widgets">
+      <div class="widget">
+        <div id="clock">00:00</div>
+        <div id="widget-date"></div>
+      </div>
+      <div class="widget">
+        <h3> SYSTEM STATUS </h3>
+        <p>REDLINE OS ONLINE</p>
+        <p id="system-status">All systems ready</p>
+      </div>
+    </aside>
+
+    <section id="window-area"></section>
+
+    <nav class="taskbar">
+      <button id="start-button">☰</button>
+      <div id="taskbar-apps"></div>
+      <div class="taskbar-right">
+        <button id="quick-settings-button">⚙</button>
+        <span id="taskbar-clock"></span>
+      </div>
+    </nav>
+
+    <section id="start-menu" class="panel hidden">
+      <h2>REDLINE MENU</h2>
+      <input id="app-search" type="search" placeholder="Search apps...">
+      <div id="app-list"></div>
+    </section>
+
+    <section id="quick-panel" class="panel hidden">
+      <h2>QUICK SETTINGS</h2>
+      <button id="theme-toggle">Toggle Theme</button>
+      <button id="mute-toggle">Mute Sounds</button>
+    </section>
+
+    <section id="dashboard" class="panel hidden">
+      <h2>REDLINE DASHBOARD</h2>
+      <p>Your desktop command center.</p>
+      <button id="dashboard-close">Close</button>
+    </section>
+
+    <div id="notifications"></div>
+  </main>
+
+  <script src="script.js?v=2026-12-03.1"></script>
+</body>
+</html>
